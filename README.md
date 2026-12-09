@@ -65,7 +65,6 @@ customer-sales-analysis-sql-excel/
 │
 ├── .gitignore
 ├── README.md
-└── README.es.md
 ```
 
 ## Fuente de datos
