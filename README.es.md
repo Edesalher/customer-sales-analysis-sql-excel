@@ -1,18 +1,20 @@
-# Análisis de Ventas y Comportamiento de Clientes — SQL Server & Excel
+# Análisis de Ventas y Comportamiento de Clientes
 
 **SQL Server · Excel · Data Storytelling**
 
 Este proyecto analiza el comportamiento de compra de los clientes y la distribución de las ventas durante 2017, utilizando SQL Server para el análisis de datos y Excel para la visualización de resultados mediante un dashboard. Este es un caso educativo para el cual se ha utilizado un dataset de ordenes de compra proveniente de Kaggle.
 
-## 1. Pregunta de negocio
+## Pregunta de negocio
 
-**¿Cómo se distribuyeron las ventas entre los clientes durante 2017 y qué oportunidades comerciales pueden identificarse a partir de su comportamiento de compra?**
+***¿Cómo se distribuyeron las ventas entre los clientes durante 2017 y qué oportunidades comerciales pueden identificarse a partir de su comportamiento de compra?***
+
+## Metodología
+
+**Período analizado:** 1 de enero de 2017 – 30 de diciembre de 2017.
 
 El análisis se enfoca en la recurrencia de compra, la concentración de ingresos y la distribución de ventas entre los segmentos de clientes.
 
-## 2. Metodología
-
-## 3. Hallazgos principales
+## Hallazgos principales
 
 ### Dashboard Preview
 
@@ -30,7 +32,7 @@ El análisis se enfoca en la recurrencia de compra, la concentración de ingreso
  
  - Consumer aportó el **45.27%** de los ingresos, seguido de Corporate con **32.98%** y Home Office con **21.75%**.
 
-## 4. Conclusión y Recomendación
+## Conclusión y Recomendación
 
 Los resultados indican que los clientes recurrentes y el grupo que más gasta son una importante fuente de ingresos. Sin embargo, no permiten afirmar que los clientes que más gastaron o del segmento "Consumer" sean necesariamente recurrentes
 
@@ -62,7 +64,3 @@ customer-sales-analysis-sql-excel/
 **Dataset:** [Superstore Dataset — Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
 
 El conjunto de datos contiene transacciones de ventas, información de clientes, detalles de productos y registros de pedidos correspondientes al período 2014–2017.
-
-**Período analizado:** 1 de enero de 2017 – 30 de diciembre de 2017.
-
-Para este proyecto se consideraron únicamente los pedidos realizados durante 2017.
