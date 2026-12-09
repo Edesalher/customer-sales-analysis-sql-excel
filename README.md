@@ -6,12 +6,12 @@ Este proyecto analiza el comportamiento de compra de los clientes y la distribuc
 
 ## Pregunta de negocio
 
-***¿Cómo se distribuyeron las ventas entre los clientes durante 2017 y qué oportunidades comerciales pueden identificarse a partir de su comportamiento de compra?***
+> ***¿Cómo se distribuyeron las ventas entre los clientes durante 2017 y qué oportunidades comerciales pueden identificarse a partir de su comportamiento de compra?***
 
 ## Metodología
 
-**Período analizado:** 1 de enero de 2017 – 30 de diciembre de 2017.
-**OS utilizado:** Ubuntu 24.04
+- **Período analizado:** 1 de enero de 2017 – 30 de diciembre de 2017.
+- **OS utilizado:** Ubuntu 24.04
 
 El análisis se enfoca en la recurrencia de compra, la concentración de ingresos y la distribución de ventas entre los segmentos de clientes.
 
@@ -43,9 +43,9 @@ El análisis se enfoca en la recurrencia de compra, la concentración de ingreso
 
 ## Conclusión y Recomendación
 
-> Los resultados indican que los clientes recurrentes y el grupo que más gasta son una importante fuente de ingresos. Sin embargo, no permiten afirmar que los clientes que más gastaron o del segmento "Consumer" sean necesariamente recurrentes
+> Los resultados indican que los clientes recurrentes y el grupo que más gasta son una importante fuente de ingresos. Sin embargo, no permiten afirmar que los clientes que más gastaron o los que pertenecen al segmento Consumer sean necesariamente recurrentes
 
-> Convendría evaluar una estrategia de fidelización piloto para incentivar la recurrencia de compra dando seguimiento a los clientes recurrentes y midiendo su frecuencia de compra así como sus ingresos generados. Esto permitirá determinar si la estrategia contribuye a incrementar las ventas antes de considerar aplicarla a mayor escala.
+> Convendría evaluar una estrategia de fidelización piloto para incentivar la recurrencia de compra, dando seguimiento a los clientes recurrentes, midiendo su frecuencia de compra, así como sus ingresos generados. Esto permitirá determinar si la estrategia contribuye a incrementar las ventas antes de considerar aplicarla a mayor escala.
 
 ## Estructura del repositorio
 
